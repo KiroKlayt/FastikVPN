@@ -1,5 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-    <style name="Theme.VPN" parent="android:Theme.Material.Light.NoActionBar" />
+    <!-- Базовая тема окна до запуска Compose. -->
+    <style name="Theme.VPN" parent="android:Theme.Material.NoActionBar" />
+
+    <!-- Стартовая тема: показывает логотип, пока приложение загружается. -->
+    <style name="Theme.VPN.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/splash_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="postSplashScreenTheme">@style/Theme.VPN</item>
+    </style>
+
 </resources>
